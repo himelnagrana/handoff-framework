@@ -4,7 +4,7 @@ A small, dependency-free Python example of a multi-agent document-analysis pipel
 
 The pipeline has one orchestrator, two workers, and a verifier. A single-prompt baseline is included so you can compare the two on the same inputs.
 
-This repo accompanies the blog post on the Part 3 experiment. The domain configuration (config, schemas, prompts, and the labelled test inputs) is explained in a companion docs folder, linked below: DOCS_REPO_URL_PLACEHOLDER
+This repo accompanies the blog post on the Part 3 experiment. The domain configuration (config, schemas, prompts, and the labelled test inputs) is explained in a companion docs folder, linked below: [dos repo](https://github.com/himelnagrana/handoff-framework-docs)
 
 ## Requirements
 
