@@ -1,0 +1,18 @@
+{
+  "structure": {
+    "thesis": "one sentence",
+    "key_claims": ["specific claims from the document, at most five"],
+    "outline": ["ordered sections, one line each"],
+    "confidence": "number from 0.0 to 1.0"
+  },
+  "evidence": {
+    "findings": [
+      {
+        "claim": "exact sentence from the document that is being challenged",
+        "paragraph": "paragraph id such as P2",
+        "issue": "unsupported number, unsourced superlative, vague attribution, or contradiction"
+      }
+    ],
+    "confidence": "number from 0.0 to 1.0"
+  }
+}

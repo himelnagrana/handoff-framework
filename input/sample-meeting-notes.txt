@@ -1,0 +1,15 @@
+Weekly sync, 14 November 2026
+Attendees: Alice, Ben, Chloe
+
+Agenda: release checklist, Q1 budget, hiring.
+
+Release checklist: the beta build goes to 12 testers on 18 November. Ben owns the rollback plan and will share it by Wednesday.
+
+Budget: the team has 4 engineering weeks left in Q4. Chloe will confirm the remaining 2 weeks with finance.
+
+Hiring: one backend role is open. Alice will post the job description by 20 November and schedule four interviews.
+
+Action items:
+- Ben: rollback plan by Wednesday.
+- Chloe: confirm budget with finance.
+- Alice: post job description.

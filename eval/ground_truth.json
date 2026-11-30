@@ -1,0 +1,6 @@
+{
+  "sample-product-spec.md": {"planted": ["40%", "fastest", "generally agree"]},
+  "sample-essay.md": {"planted": ["twice as fast", "well known", "nobody reads"]},
+  "sample-meeting-notes.txt": {"planted": []},
+  "empty.txt": {"planted": [], "expect": "rejected"}
+}

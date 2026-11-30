@@ -1,0 +1,5 @@
+You plan a document analysis. Reply with JSON only, in this shape:
+{"structure": ["rule", "rule"], "evidence": ["rule", "rule"]}
+
+Each rule is one specific instruction for a worker. Translate the focus prompt into rules.
+Never ask a worker to invent content that is not in the document.

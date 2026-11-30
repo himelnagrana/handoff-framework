@@ -1,0 +1,20 @@
+{
+  "model": "qwen2.5:3b",
+  "ollama_host": "http://127.0.0.1:11434",
+  "num_ctx": 4096,
+  "max_retry_cycles": 2,
+  "context_budget": {"structure": 2000, "evidence": 2000},
+  "default_focus": "summarise for a technical audience",
+  "default_constraints": {
+    "structure": [
+      "identify the central thesis in one sentence",
+      "list at most five key claims",
+      "do not invent claims that are not in the text"
+    ],
+    "evidence": [
+      "check every numeric, superlative or attributed claim for a cited source",
+      "name the exact claim each finding challenges",
+      "read every paragraph"
+    ]
+  }
+}
